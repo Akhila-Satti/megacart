@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main page</title>
+    <script src="main.js" defer></script>
+</head>
+<body style="background-color: rgb(81, 221, 81); display: flex;justify-content: center;align-items: center; flex-direction: column;">
+    <a href="#" id="logout" style="align-self: flex-start;">log out</a>
+    <h3 id="clock" style="align-self: flex-end;"></h3>
+    <h2 id="welcome"></h2>
+    <table style="display: flex; justify-content: center; align-items: center;">
+        <content style="display:flex ;justify-content: center;align-items: center;"><h3>Please Click on an item to add it to the cart</h3></content>
+        <tbody>
+            <tr>
+                <td id="clothing" style="border: 1px solid black;">Clothing<a><img src="./images/clothing.jpg" /></a></td>
+                <td id="health"style="border:1px solid black">Beauty & Health<a><img src="./images/health.jpg"/></a></td>
+            </tr>
+            <tr>
+                <td id="footwear" style="border: 1px solid black;">Footwear<a><img src="./images/footwear.jpg"/></a></td>
+                <td id="schoolbags" style="border: 1px solid black;">School Bags<a><img src="./images/school.jpg" /></a></td>
+            </tr>
+        </tbody>
+    </table>
+    <button style="display: flex;justify-content: center; align-items: center;" id="buy" >Click Here to view Cart</button>
+</body>
+</html>
